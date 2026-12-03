@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>말끄미 공식 홈페이지</title>
+  <meta name="description" content="PC 사용 후, 말끄미와 함께 정리해요! 나의 작업물은 안전하게, 다음 이용자를 위한 준비는 간편하게. 공용 PC 점검 및 정리 도우미" />
+  <link rel="icon" type="image/png" href="./assets/app-icon.png" />
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <!-- Top Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="brand-logo" data-tab-target="home">말끄미</a>
+
+        <nav class="top-nav" aria-label="주요 메뉴">
+          <button type="button" class="nav-item" data-tab-target="about">서비스 소개</button>
+          <button type="button" class="nav-item" data-tab-target="guide">이용 안내</button>
+          <button type="button" class="nav-item nav-download" data-download-trigger="portable">다운로드</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main-stage">
+      <!-- 1. 메인 홈 (시안 그대로 깔끔한 단일 히어로 화면) -->
+      <section class="tab-panel active" id="panel-home" aria-label="메인 화면">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <h1 class="hero-title">
+              PC 사용 후,<br />
+              말끄미와 함께<br />
+              정리해요!
+            </h1>
+
+            <div class="hero-subtitle">
+              <p>나의 작업물은 안전하게,</p>
+              <p>다음 이용자를 위한 준비는 간편하게.</p>
+            </div>
+
+            <div class="hero-cta-wrap">
+              <button type="button" class="download-btn" data-download-trigger="portable">
+                <svg class="download-icon" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 4v11" />
+                  <path d="m7.5 10.5 4.5 4.5 4.5-4.5" />
+                  <path d="M4.5 16.5v1.5a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-1.5" />
+                </svg>
+                <span>Windows 다운로드</span>
+              </button>
+              <p class="hero-caption">공용 PC 점검 및 정리 도우미</p>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <img
+              src="./assets/hero-illustration.png"
+              alt="말끄미 노트북 캐릭터 일러스트"
+              class="hero-illustration"
+              width="680"
+              height="680"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. 서비스 소개 탭 화면 -->
+      <section class="tab-panel" id="panel-about" hidden aria-label="서비스 소개">
+        <div class="container subpage-container">
+          <div class="subpage-header">
+            <span class="section-eyebrow">서비스 소개</span>
+            <h2 class="subpage-title">공용 PC 마무리를 한눈에, 안전하고 간편하게</h2>
+            <p class="subpage-desc">
+              강의실·도서관·실습실 컴퓨터를 쓴 뒤 미처 닫지 못한 창이나 로그인 계정이 남지 않도록,
+              말끄미가 꼭 필요한 마무리 항목만 쉽고 친절하게 안내합니다.
+            </p>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card">
+              <div class="feature-icon-box blue">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="14" rx="2" />
+                  <path d="M8 20h8" />
+                  <path d="M12 18v2" />
+                </svg>
+              </div>
+              <h3>열린 프로그램 안전 확인</h3>
+              <p>실행 중인 사용자 앱을 한눈에 보여주고, 작업물을 먼저 저장한 뒤 안전하게 정상 종료하도록 돕습니다.</p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon-box green">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 11l3 3L22 4" />
+                  <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+                </svg>
+              </div>
+              <h3>로그아웃 · 출력물 빠짐없이 점검</h3>
+              <p>브라우저 캐시·방문 기록·세션 정리 안내는 물론, 학교 계정 로그아웃과 프린터 출력물 회수까지 체크리스트로 챙깁니다.</p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon-box orange">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                </svg>
+              </div>
+              <h3>임의 삭제 없는 안심 설계</h3>
+              <p>사용자 확인 없이 개인 문서를 지우거나 프로그램을 강제로 끄지 않으며, 승인된 범위 안에서만 안전하게 동작합니다.</p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon-box navy">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+              </div>
+              <h3>공식 유틸리티 &amp; 내 PC 정보</h3>
+              <p>다음 이용자에게 필요한 기본 도구를 공식 배포처로 안내하고, 저장공간과 메모리 사용량을 읽기 전용으로 쉽게 보여줍니다.</p>
+            </article>
+          </div>
+
+          <!-- 마스코트 위젯 상태 소개 바 -->
+          <div class="mascot-showcase-strip">
+            <div class="strip-copy">
+              <strong>바탕화면 마스코트 위젯</strong>
+              <p>PC 상태와 사용 흐름에 따라 마스코트 표정이 자동으로 바뀌며, 클릭하면 언제든 체크리스트가 열립니다.</p>
+            </div>
+            <div class="strip-mascots">
+              <div class="mascot-mini-item">
+                <img src="./assets/normal.png" alt="평상시 마스코트" width="68" height="68" />
+                <span>평상시 대기</span>
+              </div>
+              <div class="mascot-mini-item">
+                <img src="./assets/happy.png" alt="좋음 마스코트" width="68" height="68" />
+                <span>PC 상태 좋음</span>
+              </div>
+              <div class="mascot-mini-item">
+                <img src="./assets/sad.png" alt="주의 마스코트" width="68" height="68" />
+                <span>확인 필요</span>
+              </div>
+              <div class="mascot-mini-item">
+                <img src="./assets/sleep.png" alt="수면 마스코트" width="68" height="68" />
+                <span>미조작 수면</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="subpage-bottom-nav">
+            <button type="button" class="btn-outline" data-tab-target="home">← 첫 화면으로</button>
+            <button type="button" class="btn-solid" data-download-trigger="portable">Windows 다운로드</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. 이용 안내 탭 화면 -->
+      <section class="tab-panel" id="panel-guide" hidden aria-label="이용 안내">
+        <div class="container subpage-container">
+          <div class="subpage-header">
+            <span class="section-eyebrow">이용 안내</span>
+            <h2 class="subpage-title">설치 없이 3단계로 바로 시작하세요</h2>
+            <p class="subpage-desc">
+              말끄미는 별도의 복잡한 설치 과정이 없는 포터블 프로그램입니다. 컴퓨터가 익숙하지 않은 분도 순서대로 따라 하시면 바로 사용할 수 있습니다.
+            </p>
+          </div>
+
+          <div class="step-cards-grid">
+            <article class="step-card">
+              <span class="step-pill">STEP 01</span>
+              <h3>실행 파일 내려받기</h3>
+              <p>홈페이지의 <strong>Windows 다운로드</strong> 버튼을 눌러 말끄미 실행 파일(<code>.exe</code>) 하나를 내려받습니다.</p>
+            </article>
+
+            <article class="step-card">
+              <span class="step-pill">STEP 02</span>
+              <h3>더블클릭으로 바로 실행</h3>
+              <p>설치 마법사 없이 파일을 더블클릭하면 즉시 실행됩니다. Windows 보호 창이 뜨면 <strong>[추가 정보] → [실행]</strong>을 눌러 주세요.</p>
+            </article>
+
+            <article class="step-card">
+              <span class="step-pill">STEP 03</span>
+              <h3>점검 시작 및 마무리 확인</h3>
+              <p>자리에서 일어나기 전 <strong>[점검 시작]</strong> 또는 바탕화면 캐릭터 위젯을 눌러 열린 앱과 로그아웃 여부를 확인합니다.</p>
+            </article>
+          </div>
+
+          <div class="info-two-col">
+            <div class="spec-box">
+              <h3>지원 및 권장 환경</h3>
+              <ul class="spec-list">
+                <li><span>운영체제</span><strong>Windows 10 / Windows 11 (64-bit)</strong></li>
+                <li><span>실행 방식</span><strong>무설치 단일 포터블 (.exe)</strong></li>
+                <li><span>권한 안내</span><strong>일반 사용자 권한으로 즉시 실행</strong></li>
+                <li><span>백그라운드 부담</span><strong>유휴 시 자동 절전 · 폴링 최소화</strong></li>
+              </ul>
+            </div>
+
+            <div class="faq-box">
+              <h3>자주 묻는 질문</h3>
+              <details class="faq-item" open>
+                <summary>내 문서나 바탕화면 파일이 자동으로 삭제되나요?</summary>
+                <p>아니요. 말끄미는 문서를 임의로 지우지 않으며, 사용자가 직접 눈으로 확인하고 선택한 항목만 안전하게 정리합니다.</p>
+              </details>
+              <details class="faq-item">
+                <summary>사용을 마친 뒤 프로그램을 삭제해야 하나요?</summary>
+                <p>별도로 레지스트리에 설치되지 않는 포터블 방식이므로, 공용 PC 바탕화면에 두고 다음 이용자도 그대로 편리하게 쓸 수 있습니다.</p>
+              </details>
+              <details class="faq-item">
+                <summary>위젯 위치를 옮기거나 숨길 수 있나요?</summary>
+                <p>바탕화면 마스코트를 마우스로 드래그해 원하는 위치로 옮길 수 있고, 우클릭 메뉴에서 크기 변경이나 숨기기가 가능합니다.</p>
+              </details>
+            </div>
+          </div>
+
+          <div class="subpage-bottom-nav">
+            <button type="button" class="btn-outline" data-tab-target="home">← 첫 화면으로</button>
+            <button type="button" class="btn-solid" data-download-trigger="portable">Windows 다운로드</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- 다운로드 모달 -->
+  <div class="modal-backdrop" id="downloadModal" hidden aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="downloadModalTitle">
+      <div class="modal-head">
+        <h2 id="downloadModalTitle">말끄미 Windows 다운로드</h2>
+        <button type="button" class="modal-close" data-close-modal aria-label="닫기">×</button>
+      </div>
+      <div class="modal-content">
+        <div class="download-box">
+          <div>
+            <strong id="downloadFileTitle">말끄미 포터블 실행 파일</strong>
+            <p id="downloadStatusText">Windows 10 · 11 (64-bit) · 약 42.6 MB</p>
+          </div>
+          <a href="#" class="modal-download-btn" id="directDownloadLink" target="_blank" rel="noopener">
+            다운로드
+          </a>
+        </div>
+
+        <p class="config-tip" id="unconfiguredTip" hidden>
+          <code>website/script.js</code> 상단의 <code>RELEASE_CONFIG.downloadUrl</code>에 GitHub Releases 등 배포 주소를 입력하면 버튼 클릭 시 즉시 다운로드됩니다.
+        </p>
+
+        <div class="mini-guide">
+          <p>• 별도 설치 과정 없이 내려받은 <code>.exe</code> 파일을 더블클릭하면 바로 실행됩니다.</p>
+          <p>• 처음 실행 시 Windows의 PC 보호 창이 나타나면 <strong>[추가 정보] → [실행]</strong>을 눌러 주세요.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
